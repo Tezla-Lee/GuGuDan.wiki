@@ -1,5 +1,6 @@
 ## 구구단
 인프런 - 자바플레이그라운드 - 구구단 만들기
+
 '''
 public class TwoThree {
 
@@ -18,6 +19,5 @@ public class TwoThree {
 			System.out.println();
 		}
 	}
-
 }
 '''
